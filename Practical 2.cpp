@@ -2,13 +2,11 @@
 #include<conio.h>
 
 int main()
-
 {
-	printf("Name  : Harsh Bhadeshiya\n");
-	printf("Number: 8980172709\n");
-	printf("Gmail : Harshbhadeshiya435@gmail.com\n");
-	printf("City  : Rajkot");
-	
-	return 0;
-	
+    printf("Name  : [Your Name]\n");
+    printf("Number: [Your Number]\n");
+    printf("Email : [Your Email]\n");
+    printf("City  : [Your City]");
+
+    return 0;
 }
